@@ -8,4 +8,10 @@ Since the decision was made to switch to Scala in late 2012, a significant numbe
 ** A Java class implementing the annotation @interface (because annotations defined in Scala aren't visible at runtime) with lots of boilerplate;
 ** A class implementing `ConstraintValidator` using a limited, mutable domain to encode violation constraints.
 
-While working around these limitations we begun searching for a cleaner, more powerful model for expressing validations.
+While working around these limitations we begun searching for a cleaner, more powerful model for expressing validations. Being a Scala shop we had a couple more options to choose from, but we were unhappy with all of our options:
+* [Scalaz](https://github.com/scalaz/scalaz)'s validation features are extremely poorly documented (as is Scalaz as a whole), and in practice relies on a bunch of examples and the occasional [blog post](http://blog.lunatech.com/2012/03/02/validation-scala) to explain how it's used. Furthermore, constraints are typically encoded with function composition followed by a `.failNel` or `.successNel` call, which makes them hard to read and reason about; worse still, validators are combined with the IMO unbearable "Macaulay Culkin" operator (`|@|`) and provides a very poor violation model.
+* The [InputValidator](https://github.com/seratch/inputvalidator) library provides a much cleaner model than Scalaz, but requires mapping your domain models to named inputs in the validator. While very flexible, with even a trivial number of validators this quickly becomes terribly verbose, and is also less inefficient at runtime.
+* [Rob Dickens's idea](http://robsscala.blogspot.co.il/2012/04/validation-without-scalaz.html) for using `Either`s to encode the results does away with Scalaz, but suffers from many of the same drawbacks: a hard to read rule definition model, and an overly simplified violation model.
+
+Because we couldn't find what we were looking for, and because it seemed like an interesting challenge, we decided to write our own. Enter: Accord.
+
