@@ -7,7 +7,7 @@ Accord provides [ScalaTest](http://www.scalatest.org/) matchers on validation re
 Add the following to your build.sbt or to the settings in your Scala build configuration:
 
 ```scala
-libraryDependencies += "com.wix" %% "accord-scalatest" % "0.1" % "test"
+libraryDependencies += "com.wix" %% "accord-scalatest" % "0.3" % "test"
 ```
 
 ## Using Maven
@@ -18,7 +18,7 @@ Add the following to your POM:
 <dependency>
     <groupId>com.wix</groupId>
     <artifactId>accord-scalatest_${scala.tools.version}</artifactId>
-    <version>0.1</version>
+    <version>0.3</version>
     <scope>test</scope>
 </dependency>
 ```
