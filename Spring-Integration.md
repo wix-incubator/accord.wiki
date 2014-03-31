@@ -5,7 +5,7 @@ Accord provides an integration layer for [Spring Validation](http://docs.spring.
 ## Using sbt
 
 ```scala
-libraryDependencies += "com.wix" %% "accord-spring3" % "0.1"
+libraryDependencies += "com.wix" %% "accord-spring3" % "0.3"
 ```
 
 ## Using Maven
@@ -16,7 +16,7 @@ Add the following to your POM:
 <dependency>
     <groupId>com.wix</groupId>
     <artifactId>accord-spring3_${scala.tools.version}</artifactId>
-    <version>0.1</version>
+    <version>0.3</version>
 </dependency>
 ```
 
@@ -26,7 +26,7 @@ Two elements are required to integrate Accord with Spring:
 
 ## Validator Resolver
 
-Because Accord is intended to be used in Scala code directly, it does not provide any out-of-the-box facilities for registering validators with an IoC container. The Spring integration layer adds the concept of a _validator resolver_, which is essentially responsible for answering the question: given a type `T`, what is  `Validator[T]`? This is normally handled by the implicit parameter requirement of the Accord `validate` API.
+Because Accord is intended to be used in Scala code directly, it does not provide any out-of-the-box facilities for registering validators with an IoC container. The Spring integration layer adds the concept of a _validator resolver_, which is essentially responsible for answering the question: given a type `T`, what is `Validator[T]`? This is normally handled by the implicit parameter requirement of the Accord `validate` API.
 
 A resolver extends the trait `AccordValidatorResolver`; currently the only implementation available out-of-the-box is the default `CompanionObjectAccordValidatorResolver`, which for any class `T` tries to find a suitable validator in the companion object for `T`. For example:
 
