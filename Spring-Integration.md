@@ -16,7 +16,7 @@ Add the following to your POM:
 <dependency>
     <groupId>com.wix</groupId>
     <artifactId>accord-spring3_${scala.tools.version}</artifactId>
-    <version>0.3</version>
+    <version>0.3.1</version>
 </dependency>
 ```
 
