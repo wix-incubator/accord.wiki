@@ -5,7 +5,7 @@ Accord provides an integration layer for [Spring Validation](http://docs.spring.
 ## Using sbt
 
 ```scala
-libraryDependencies += "com.wix" %% "accord-spring3" % "0.3.1"
+libraryDependencies += "com.wix" %% "accord-spring3" % "0.4"
 ```
 
 ## Using Maven
