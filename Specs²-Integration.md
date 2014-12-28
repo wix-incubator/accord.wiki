@@ -7,7 +7,7 @@ Accord provides [Specs²](http://www.scalatest.org/) matchers on validation resu
 Add the following to your build.sbt or to the settings in your Scala build configuration:
 
 ```scala
-libraryDependencies += "com.wix" %% "accord-specs2" % "0.4" % "test"
+libraryDependencies += "com.wix" %% "accord-specs2" % "0.4.1" % "test"
 ```
 
 ## Using Maven
@@ -18,7 +18,7 @@ Add the following to your POM:
 <dependency>
     <groupId>com.wix</groupId>
     <artifactId>accord-specs2_${scala.tools.version}</artifactId>
-    <version>0.4</version>
+    <version>0.4.1</version>
     <scope>test</scope>
 </dependency>
 ```
