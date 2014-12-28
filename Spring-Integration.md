@@ -5,7 +5,7 @@ Accord provides an integration layer for [Spring Validation](http://docs.spring.
 ## Using sbt
 
 ```scala
-libraryDependencies += "com.wix" %% "accord-spring3" % "0.4"
+libraryDependencies += "com.wix" %% "accord-spring3" % "0.4.1"
 ```
 
 ## Using Maven
@@ -16,7 +16,7 @@ Add the following to your POM:
 <dependency>
     <groupId>com.wix</groupId>
     <artifactId>accord-spring3_${scala.tools.version}</artifactId>
-    <version>0.3.1</version>
+    <version>0.4.1</version>
 </dependency>
 ```
 
