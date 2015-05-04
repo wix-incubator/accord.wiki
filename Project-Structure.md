@@ -22,7 +22,7 @@ This module provides Specs² matchers that enable you to easily match validation
 
 ## accord-spring3
 
-This module provides facilities for integrating Accord validators in an existing Spring application via [Spring Validation](docs.spring.io/spring/docs/current/spring-framework-reference/html/validation.html). See [[Spring Integration]] for more information.
+This module provides facilities for integrating Accord validators in an existing Spring application via [Spring Validation](http://docs.spring.io/spring/docs/current/spring-framework-reference/html/validation.html). See [[Spring Integration]] for more information.
 
 # Build system
 
