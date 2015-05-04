@@ -14,15 +14,15 @@ Accord depends on the Scala reflection library (`scala-reflect`), but only at co
 
 ## accord-scalatest
 
-This module provides ScalaTest matchers that enable you to easily match validation results against failure/success expectations. See [[ScalaTest Integration]] for more information.
+This module provides ScalaTest matchers that enable you to easily match validation results against failure/success expectations. See [ScalaTest Integration](https://github.com/wix/accord/blob/master/scalatest/README.md). for more information.
 
 ## accord-specs2
 
-This module provides Specs² matchers that enable you to easily match validation results against failure/success expectations. See [[Specs² Integration]] for more information.
+This module provides Specs² matchers that enable you to easily match validation results against failure/success expectations. See [Specs² Integration](https://github.com/wix/accord/blob/master/specs2/README.md) for more information.
 
 ## accord-spring3
 
-This module provides facilities for integrating Accord validators in an existing Spring application via [Spring Validation](http://docs.spring.io/spring/docs/current/spring-framework-reference/html/validation.html). See [[Spring Integration]] for more information.
+This module provides facilities for integrating Accord validators in an existing Spring application via [Spring Validation](http://docs.spring.io/spring/docs/current/spring-framework-reference/html/validation.html). See [Spring Integration](https://github.com/wix/accord/blob/master/spring3/README.md) for more information.
 
 # Build system
 
