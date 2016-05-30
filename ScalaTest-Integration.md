@@ -1,1 +1,1 @@
-Moved into [the source tree](https://github.com/wix/accord/blob/master/scalatest/README.md).
+Moved to [the project website](http://wix.github.io/accord/scalatest.html).
